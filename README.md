@@ -1,19 +1,9 @@
-# NRC OneShot Lite — Site (GitHub Pages)
+# NRC OneShot Lite — GitHub Pages Site (EN primary + FR/DE/AR)
 
-**FR 🇫🇷**  
-Site officiel de **NRC OneShot Lite** — extension Chrome MV3 affichant un widget visuel sur OpenSea pour calculer les profits potentiels et le ROI en temps réel.  
-Ce dépôt héberge les pages publiques exigées par le Chrome Web Store :  
-- [Politique de confidentialité](./privacy.html)  
-- [Conditions d’utilisation (EULA)](./terms.html)  
-- [Support & Contact](./support.html)  
+This repository hosts the public pages for Chrome Web Store compliance and user information.
 
-Aucune donnée utilisateur n’est collectée, stockée ou transmise.
+- **Privacy Policy**: `privacy.html`
+- **Terms of Use (EULA)**: `terms.html`
+- **Support & Contact**: `support.html`
 
-**EN 🇬🇧**  
-Official site for **NRC OneShot Lite** — Chrome MV3 extension displaying a visual widget on OpenSea to calculate potential profit & ROI in real time.  
-This repository hosts the public pages required by the Chrome Web Store:  
-- [Privacy Policy](./privacy.html)  
-- [Terms of Use (EULA)](./terms.html)  
-- [Support & Contact](./support.html)  
-
-No user data is collected, stored, or transmitted.
+**Non‑affiliation**: NRC OneShot Lite is an independent third‑party tool. It is not affiliated with, endorsed by, or sponsored by OpenSea.
